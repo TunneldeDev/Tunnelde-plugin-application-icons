@@ -1,0 +1,42 @@
+{
+  "id": "legacy-icons",
+  "name": "Legacy Application Icons",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "runtime": "theme",
+  "author": "TunneldeDev",
+  "readme": "README.md",
+  "description": "Restores the classic Tunnelde application icon for users who prefer the pre-silver branding.",
+  "engines": {
+    "tunnelde": ">=0.35.0-beta.1"
+  },
+  "themes": [
+    {
+      "id": "classic-silver",
+      "name": "Classic Silver",
+      "appearance": "light",
+      "accent": "#6b7280",
+      "colors": {
+        "background": "#f5f6f8"
+      }
+    }
+  ],
+  "applicationIcons": [
+    {
+      "id": "classic",
+      "name": "Classic Tunnelde",
+      "renderer": "icons/classic-256.png",
+      "window": "icons/classic-128.png",
+      "tray": "icons/classic-32.png",
+      "macosTemplate": "icons/classic-template.png"
+    }
+  ],
+  "commands": [],
+  "views": [],
+  "permissions": [],
+  "tags": [
+    "appearance",
+    "icons",
+    "legacy"
+  ]
+}
