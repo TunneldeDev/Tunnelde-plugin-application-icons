@@ -1,7 +1,8 @@
-# Legacy Application Icons
+# Tunnelde Application Icons
 
-Restore the classic Tunnelde application icon for users who prefer the branding used before
-the silver icon update. The artwork comes from Tunnelde commit
+Tunnelde Application Icons is the collection of optional application icon styles for Tunnelde.
+It currently includes **Classic Tunnelde**, which restores the classic application icon for users
+who prefer the branding used before the silver icon update. The artwork comes from Tunnelde commit
 `00d5abc21709b8eef58bc39b192f5444e873ccf8`, immediately before the silver branding change.
 
 Requires Tunnelde 2.15.0 or later. Install the package from the marketplace, a ZIP archive or a local

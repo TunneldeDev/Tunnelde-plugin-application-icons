@@ -1,12 +1,12 @@
 {
   "id": "legacy-icons",
-  "name": "Legacy Application Icons",
-  "version": "1.0.1",
+  "name": "Tunnelde Application Icons",
+  "version": "1.0.2",
   "apiVersion": 1,
   "runtime": "theme",
   "author": "TunneldeDev",
   "readme": "README.md",
-  "description": "Restores the classic Tunnelde application icon for users who prefer the pre-silver branding.",
+  "description": "Application icon collection for Tunnelde, starting with the classic pre-silver branding.",
   "engines": {
     "tunnelde": ">=2.15.0"
   },
@@ -37,6 +37,6 @@
   "tags": [
     "appearance",
     "icons",
-    "legacy"
+    "branding"
   ]
 }

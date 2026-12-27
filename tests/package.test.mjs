@@ -8,8 +8,10 @@ import { inspectArchive, packagePlugin, verifyArchive } from "@tunnelde/plugin-s
 const root = new URL("..", import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("tunnelde-plugin.json", root), "utf8"));
 
-test("manifest declares the classic application icon group and matching legacy theme", () => {
+test("manifest declares the classic application icon group and matching compatibility theme", () => {
   assert.equal(manifest.id, "legacy-icons");
+  assert.equal(manifest.name, "Tunnelde Application Icons");
+  assert.equal(manifest.version, "1.0.2");
   assert.equal(manifest.runtime, "theme");
   assert.deepEqual(manifest.applicationIcons, [
     {
@@ -25,7 +27,7 @@ test("manifest declares the classic application icon group and matching legacy t
 });
 
 test("package archive has a stable root layout and matching checksum", async (t) => {
-  const output = await mkdtemp(join(tmpdir(), "tunnelde-plugin-legacy-icons-"));
+  const output = await mkdtemp(join(tmpdir(), "tunnelde-plugin-application-icons-"));
   t.after(() => rm(output, { recursive: true, force: true }));
   const entry = await packagePlugin({ output });
   const bytes = await readFile(join(output, `${entry.id}-${entry.version}.zip`));
