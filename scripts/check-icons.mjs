@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import { readFile, stat } from "node:fs/promises";
-import { join } from "node:path";
 
 const root = new URL("..", import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("tunnelde-plugin.json", root), "utf8"));

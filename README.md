@@ -1,14 +1,15 @@
 # Legacy Application Icons
 
 Restore the classic Tunnelde application icon for users who prefer the branding used before
-the silver icon update. The artwork is copied from Tunnelde commit `7668f001^`, the revision
-immediately before the silver branding change.
+the silver icon update. The artwork comes from Tunnelde commit
+`00d5abc21709b8eef58bc39b192f5444e873ccf8`, immediately before the silver branding change.
 
-Install this declarative theme package from the Tunnelde marketplace, a ZIP archive or a local
+Requires Tunnelde 2.15.0 or later. Install the package from the marketplace, a ZIP archive or a local
 folder. Open **Settings → Appearance → Application icon** and choose **Classic Tunnelde**, or
 open the plugin details and select the icon there. The selected icon applies to the app window,
-system tray, macOS Dock, renderer favicon and in-app branding. The optional **Classic Silver**
-palette is provided for users who want the matching older appearance.
+system tray, macOS Dock, renderer favicon and in-app branding. Desktop shortcuts and installers
+use the icon shipped with Tunnelde. The package also includes the optional **Classic Silver**
+palette for compatibility with the Hub's theme package validator.
 
 This package contains no executable code, commands, views or permissions. It does not use Node,
 read user files, make network requests or upload data. The four PNG resources are bounded package

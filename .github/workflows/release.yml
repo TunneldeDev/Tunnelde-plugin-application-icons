@@ -36,9 +36,12 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run verify
       - run: npm run package
+      - name: Resolve tagged source commit
+        run: echo "PACKAGE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Publish and verify immutable assets
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           PACKAGE_TAG: ${{ inputs.tag || github.ref_name }}
+          PACKAGE_PRERELEASE: 'false'
         run: npm run publish:release
