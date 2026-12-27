@@ -1,10 +1,10 @@
 {
-  "name": "@tunnelde/plugin-legacy-icons",
-  "version": "1.0.2",
+  "name": "@tunnelde/plugin-application-icons",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "license": "GPL-3.0-only",
-  "repository": "https://github.com/TunneldeDev/Tunnelde-plugin-legacy-icons",
+  "repository": "https://github.com/TunneldeDev/Tunnelde-plugin-application-icons",
   "engines": {
     "node": ">=22"
   },

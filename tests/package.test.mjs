@@ -9,9 +9,9 @@ const root = new URL("..", import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("tunnelde-plugin.json", root), "utf8"));
 
 test("manifest declares the classic application icon group and matching compatibility theme", () => {
-  assert.equal(manifest.id, "legacy-icons");
+  assert.equal(manifest.id, "application-icons");
   assert.equal(manifest.name, "Tunnelde Application Icons");
-  assert.equal(manifest.version, "1.0.2");
+  assert.equal(manifest.version, "2.0.0");
   assert.equal(manifest.runtime, "theme");
   assert.deepEqual(manifest.applicationIcons, [
     {
@@ -33,7 +33,7 @@ test("package archive has a stable root layout and matching checksum", async (t)
   const bytes = await readFile(join(output, `${entry.id}-${entry.version}.zip`));
   const packaged = verifyArchive(bytes, entry);
   const archive = inspectArchive(bytes);
-  assert.equal(packaged.id, "legacy-icons");
+  assert.equal(packaged.id, "application-icons");
   assert.ok(archive.has("icons/classic-256.png"));
   assert.ok(archive.has("icons/classic-template.png"));
   assert.deepEqual(await packagePlugin({ output }), entry);
